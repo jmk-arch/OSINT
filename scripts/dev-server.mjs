@@ -19,6 +19,7 @@ const routes = new Map([
   ['/api/health', (await import('../api/health.js')).default],
   ['/api/session', (await import('../api/session.js')).default],
   ['/api/search', (await import('../api/search.js')).default],
+  ['/api/lookup', (await import('../api/lookup.js')).default],
 ]);
 
 const server = http.createServer(async (req, res) => {
