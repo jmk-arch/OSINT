@@ -1,0 +1,990 @@
+[
+  {
+    "id": "demo-atlas-root",
+    "title": "Atlas · 기본 도메인",
+    "kind": "domain",
+    "value": "atlas.example",
+    "description": "프로젝트의 기본 웹 자산을 표현하는 데모 기록입니다. 실제 DNS 조회 결과가 아닙니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-12-02T09:30:00Z",
+    "tags": [
+      "도메인",
+      "TLS",
+      "공개 자산",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-network",
+      "demo-atlas-certificate",
+      "demo-atlas-inventory"
+    ]
+  },
+  {
+    "id": "demo-atlas-api",
+    "title": "Atlas · API 엔드포인트",
+    "kind": "domain",
+    "value": "api.atlas.example",
+    "description": "공개 API 자산의 출처와 문서를 묶어 보는 예시입니다. 연결된 주소는 가상의 샘플입니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-12-01T08:30:00Z",
+    "tags": [
+      "API",
+      "인프라",
+      "문서",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-docs",
+    "title": "Atlas · 문서 사이트",
+    "kind": "domain",
+    "value": "docs.atlas.example",
+    "description": "개발자 문서 사이트를 나타내는 샘플 레코드입니다. 외부 사이트를 수집하지 않았습니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-30T07:30:00Z",
+    "tags": [
+      "문서",
+      "개발자",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-network",
+    "title": "Atlas · 네트워크 관찰",
+    "kind": "ip",
+    "value": "192.0.2.10",
+    "description": "문서용 IP 대역을 사용한 가상 네트워크 관찰 기록입니다. 실제 소유자나 위치를 나타내지 않습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-29T06:30:00Z",
+    "tags": [
+      "IPv4",
+      "문서용 IP",
+      "네트워크",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-certificate",
+      "demo-atlas-inventory"
+    ]
+  },
+  {
+    "id": "demo-atlas-edge",
+    "title": "Atlas · 엣지 노드",
+    "kind": "ip",
+    "value": "198.51.100.20",
+    "description": "엣지 노드 연결을 표현한 합성 데이터입니다. 어떤 실제 서버에 대한 검사도 수행하지 않았습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-28T05:30:00Z",
+    "tags": [
+      "IPv4",
+      "엣지",
+      "문서용 IP",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-package",
+    "title": "Atlas · 배포 패키지 해시",
+    "kind": "hash",
+    "value": "baff07618fd62071dcb4012ee09804f280cf0da2cf6ce73f98948af20ce5275c",
+    "description": "샘플 문자열을 SHA-256으로 계산한 값입니다. 실제 악성 파일이나 평판 점수를 의미하지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-27T04:30:00Z",
+    "tags": [
+      "SHA-256",
+      "무결성",
+      "파일",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-manifest",
+    "title": "Atlas · 매니페스트 해시",
+    "kind": "hash",
+    "value": "8030d9cd094d67b467101d3e418d9f35facd8499a3ef7f1a7a2cea94956bf31c",
+    "description": "가상 매니페스트의 무결성 식별자 예시입니다. 파일은 포함되지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-26T03:30:00Z",
+    "tags": [
+      "SHA-256",
+      "매니페스트",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-certificate",
+    "title": "Atlas · certificate 갱신 기록",
+    "kind": "document",
+    "value": "ATLAS-CERT-2026",
+    "description": "공개 인증서 관찰을 기록하는 형식의 예시입니다. 유효기간과 연결 관계는 모두 데모용으로 작성했습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-25T02:30:00Z",
+    "tags": [
+      "certificate",
+      "TLS",
+      "운영 기록",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-inventory"
+    ]
+  },
+  {
+    "id": "demo-atlas-release",
+    "title": "Atlas · 릴리스 노트",
+    "kind": "document",
+    "value": "ATLAS-RELEASE-2026",
+    "description": "가상 프로젝트의 릴리스 문서입니다. 검색, 저장, CSV 내보내기 흐름을 테스트할 수 있습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-24T01:30:00Z",
+    "tags": [
+      "릴리스",
+      "문서",
+      "변경 이력",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-advisory",
+    "title": "Atlas · 보안 권고문 샘플",
+    "kind": "document",
+    "value": "ATLAS-ADVISORY-2026",
+    "description": "보안 권고문을 정리하는 형식의 샘플입니다. 실제 취약점이나 침해 사실을 주장하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-23T00:30:00Z",
+    "tags": [
+      "보안 공지",
+      "가이드",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-inventory",
+    "title": "Atlas · 공개 자산 목록",
+    "kind": "document",
+    "value": "ATLAS-ASSETS-2026",
+    "description": "도메인, IP, 문서의 명시적 연결을 보여 주는 가상의 자산 목록입니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-21T23:30:00Z",
+    "tags": [
+      "자산 목록",
+      "인프라",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-atlas-policy",
+    "title": "Atlas · 데이터 사용 정책",
+    "kind": "document",
+    "value": "ATLAS-POLICY-2026",
+    "description": "출처와 자료 이용 조건을 함께 관리하는 예시 문서입니다. 개인정보 및 인증정보는 포함하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-20T22:30:00Z",
+    "tags": [
+      "정책",
+      "데이터 출처",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-atlas-root",
+      "demo-atlas-network",
+      "demo-atlas-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-root",
+    "title": "Orion · 기본 도메인",
+    "kind": "domain",
+    "value": "orion.example",
+    "description": "프로젝트의 기본 웹 자산을 표현하는 데모 기록입니다. 실제 DNS 조회 결과가 아닙니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-28T09:30:00Z",
+    "tags": [
+      "도메인",
+      "TLS",
+      "공개 자산",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-network",
+      "demo-orion-certificate",
+      "demo-orion-inventory"
+    ]
+  },
+  {
+    "id": "demo-orion-api",
+    "title": "Orion · API 엔드포인트",
+    "kind": "domain",
+    "value": "api.orion.example",
+    "description": "공개 API 자산의 출처와 문서를 묶어 보는 예시입니다. 연결된 주소는 가상의 샘플입니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-27T08:30:00Z",
+    "tags": [
+      "API",
+      "인프라",
+      "문서",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-docs",
+    "title": "Orion · 문서 사이트",
+    "kind": "domain",
+    "value": "docs.orion.example",
+    "description": "개발자 문서 사이트를 나타내는 샘플 레코드입니다. 외부 사이트를 수집하지 않았습니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-26T07:30:00Z",
+    "tags": [
+      "문서",
+      "개발자",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-network",
+    "title": "Orion · 네트워크 관찰",
+    "kind": "ip",
+    "value": "192.0.2.11",
+    "description": "문서용 IP 대역을 사용한 가상 네트워크 관찰 기록입니다. 실제 소유자나 위치를 나타내지 않습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-25T06:30:00Z",
+    "tags": [
+      "IPv4",
+      "문서용 IP",
+      "네트워크",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-certificate",
+      "demo-orion-inventory"
+    ]
+  },
+  {
+    "id": "demo-orion-edge",
+    "title": "Orion · 엣지 노드",
+    "kind": "ip",
+    "value": "198.51.100.21",
+    "description": "엣지 노드 연결을 표현한 합성 데이터입니다. 어떤 실제 서버에 대한 검사도 수행하지 않았습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-24T05:30:00Z",
+    "tags": [
+      "IPv4",
+      "엣지",
+      "문서용 IP",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-package",
+    "title": "Orion · 배포 패키지 해시",
+    "kind": "hash",
+    "value": "29e4453f88ff0986194d1b89535cebd2d3bea8a273d83b8c8f8d685dbbda6bb0",
+    "description": "샘플 문자열을 SHA-256으로 계산한 값입니다. 실제 악성 파일이나 평판 점수를 의미하지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-23T04:30:00Z",
+    "tags": [
+      "SHA-256",
+      "무결성",
+      "파일",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-manifest",
+    "title": "Orion · 매니페스트 해시",
+    "kind": "hash",
+    "value": "4706be2f7b88be25f122a0ce42d1aff7afe7cd7efe48001793cf4d98db997dc1",
+    "description": "가상 매니페스트의 무결성 식별자 예시입니다. 파일은 포함되지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-22T03:30:00Z",
+    "tags": [
+      "SHA-256",
+      "매니페스트",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-certificate",
+    "title": "Orion · certificate 갱신 기록",
+    "kind": "document",
+    "value": "ORION-CERT-2026",
+    "description": "공개 인증서 관찰을 기록하는 형식의 예시입니다. 유효기간과 연결 관계는 모두 데모용으로 작성했습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-21T02:30:00Z",
+    "tags": [
+      "certificate",
+      "TLS",
+      "운영 기록",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-inventory"
+    ]
+  },
+  {
+    "id": "demo-orion-release",
+    "title": "Orion · 릴리스 노트",
+    "kind": "document",
+    "value": "ORION-RELEASE-2026",
+    "description": "가상 프로젝트의 릴리스 문서입니다. 검색, 저장, CSV 내보내기 흐름을 테스트할 수 있습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-20T01:30:00Z",
+    "tags": [
+      "릴리스",
+      "문서",
+      "변경 이력",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-advisory",
+    "title": "Orion · 보안 권고문 샘플",
+    "kind": "document",
+    "value": "ORION-ADVISORY-2026",
+    "description": "보안 권고문을 정리하는 형식의 샘플입니다. 실제 취약점이나 침해 사실을 주장하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-19T00:30:00Z",
+    "tags": [
+      "보안 공지",
+      "가이드",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-inventory",
+    "title": "Orion · 공개 자산 목록",
+    "kind": "document",
+    "value": "ORION-ASSETS-2026",
+    "description": "도메인, IP, 문서의 명시적 연결을 보여 주는 가상의 자산 목록입니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-17T23:30:00Z",
+    "tags": [
+      "자산 목록",
+      "인프라",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-orion-policy",
+    "title": "Orion · 데이터 사용 정책",
+    "kind": "document",
+    "value": "ORION-POLICY-2026",
+    "description": "출처와 자료 이용 조건을 함께 관리하는 예시 문서입니다. 개인정보 및 인증정보는 포함하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-16T22:30:00Z",
+    "tags": [
+      "정책",
+      "데이터 출처",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-orion-root",
+      "demo-orion-network",
+      "demo-orion-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-root",
+    "title": "Meridian · 기본 도메인",
+    "kind": "domain",
+    "value": "meridian.example",
+    "description": "프로젝트의 기본 웹 자산을 표현하는 데모 기록입니다. 실제 DNS 조회 결과가 아닙니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-24T09:30:00Z",
+    "tags": [
+      "도메인",
+      "TLS",
+      "공개 자산",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-network",
+      "demo-meridian-certificate",
+      "demo-meridian-inventory"
+    ]
+  },
+  {
+    "id": "demo-meridian-api",
+    "title": "Meridian · API 엔드포인트",
+    "kind": "domain",
+    "value": "api.meridian.example",
+    "description": "공개 API 자산의 출처와 문서를 묶어 보는 예시입니다. 연결된 주소는 가상의 샘플입니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-23T08:30:00Z",
+    "tags": [
+      "API",
+      "인프라",
+      "문서",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-docs",
+    "title": "Meridian · 문서 사이트",
+    "kind": "domain",
+    "value": "docs.meridian.example",
+    "description": "개발자 문서 사이트를 나타내는 샘플 레코드입니다. 외부 사이트를 수집하지 않았습니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-22T07:30:00Z",
+    "tags": [
+      "문서",
+      "개발자",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-network",
+    "title": "Meridian · 네트워크 관찰",
+    "kind": "ip",
+    "value": "192.0.2.12",
+    "description": "문서용 IP 대역을 사용한 가상 네트워크 관찰 기록입니다. 실제 소유자나 위치를 나타내지 않습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-21T06:30:00Z",
+    "tags": [
+      "IPv4",
+      "문서용 IP",
+      "네트워크",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-certificate",
+      "demo-meridian-inventory"
+    ]
+  },
+  {
+    "id": "demo-meridian-edge",
+    "title": "Meridian · 엣지 노드",
+    "kind": "ip",
+    "value": "198.51.100.22",
+    "description": "엣지 노드 연결을 표현한 합성 데이터입니다. 어떤 실제 서버에 대한 검사도 수행하지 않았습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-20T05:30:00Z",
+    "tags": [
+      "IPv4",
+      "엣지",
+      "문서용 IP",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-package",
+    "title": "Meridian · 배포 패키지 해시",
+    "kind": "hash",
+    "value": "c752fd9f77dda755226a129dd7b4b4e484e1e4e34031b32e7463fae3e7ca8f60",
+    "description": "샘플 문자열을 SHA-256으로 계산한 값입니다. 실제 악성 파일이나 평판 점수를 의미하지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-19T04:30:00Z",
+    "tags": [
+      "SHA-256",
+      "무결성",
+      "파일",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-manifest",
+    "title": "Meridian · 매니페스트 해시",
+    "kind": "hash",
+    "value": "738dab1646a8ee61cdb722793fd275ca479015e5dc7706e8e5870475e4fa3691",
+    "description": "가상 매니페스트의 무결성 식별자 예시입니다. 파일은 포함되지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-18T03:30:00Z",
+    "tags": [
+      "SHA-256",
+      "매니페스트",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-certificate",
+    "title": "Meridian · certificate 갱신 기록",
+    "kind": "document",
+    "value": "MERIDIAN-CERT-2026",
+    "description": "공개 인증서 관찰을 기록하는 형식의 예시입니다. 유효기간과 연결 관계는 모두 데모용으로 작성했습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-17T02:30:00Z",
+    "tags": [
+      "certificate",
+      "TLS",
+      "운영 기록",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-inventory"
+    ]
+  },
+  {
+    "id": "demo-meridian-release",
+    "title": "Meridian · 릴리스 노트",
+    "kind": "document",
+    "value": "MERIDIAN-RELEASE-2026",
+    "description": "가상 프로젝트의 릴리스 문서입니다. 검색, 저장, CSV 내보내기 흐름을 테스트할 수 있습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-16T01:30:00Z",
+    "tags": [
+      "릴리스",
+      "문서",
+      "변경 이력",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-advisory",
+    "title": "Meridian · 보안 권고문 샘플",
+    "kind": "document",
+    "value": "MERIDIAN-ADVISORY-2026",
+    "description": "보안 권고문을 정리하는 형식의 샘플입니다. 실제 취약점이나 침해 사실을 주장하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-15T00:30:00Z",
+    "tags": [
+      "보안 공지",
+      "가이드",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-inventory",
+    "title": "Meridian · 공개 자산 목록",
+    "kind": "document",
+    "value": "MERIDIAN-ASSETS-2026",
+    "description": "도메인, IP, 문서의 명시적 연결을 보여 주는 가상의 자산 목록입니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-13T23:30:00Z",
+    "tags": [
+      "자산 목록",
+      "인프라",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-meridian-policy",
+    "title": "Meridian · 데이터 사용 정책",
+    "kind": "document",
+    "value": "MERIDIAN-POLICY-2026",
+    "description": "출처와 자료 이용 조건을 함께 관리하는 예시 문서입니다. 개인정보 및 인증정보는 포함하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-12T22:30:00Z",
+    "tags": [
+      "정책",
+      "데이터 출처",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-meridian-root",
+      "demo-meridian-network",
+      "demo-meridian-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-root",
+    "title": "Nova · 기본 도메인",
+    "kind": "domain",
+    "value": "nova.example",
+    "description": "프로젝트의 기본 웹 자산을 표현하는 데모 기록입니다. 실제 DNS 조회 결과가 아닙니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-20T09:30:00Z",
+    "tags": [
+      "도메인",
+      "TLS",
+      "공개 자산",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-network",
+      "demo-nova-certificate",
+      "demo-nova-inventory"
+    ]
+  },
+  {
+    "id": "demo-nova-api",
+    "title": "Nova · API 엔드포인트",
+    "kind": "domain",
+    "value": "api.nova.example",
+    "description": "공개 API 자산의 출처와 문서를 묶어 보는 예시입니다. 연결된 주소는 가상의 샘플입니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-19T08:30:00Z",
+    "tags": [
+      "API",
+      "인프라",
+      "문서",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-docs",
+    "title": "Nova · 문서 사이트",
+    "kind": "domain",
+    "value": "docs.nova.example",
+    "description": "개발자 문서 사이트를 나타내는 샘플 레코드입니다. 외부 사이트를 수집하지 않았습니다.",
+    "source": "인프라 관찰 샘플",
+    "observedAt": "2026-11-18T07:30:00Z",
+    "tags": [
+      "문서",
+      "개발자",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-network",
+    "title": "Nova · 네트워크 관찰",
+    "kind": "ip",
+    "value": "192.0.2.13",
+    "description": "문서용 IP 대역을 사용한 가상 네트워크 관찰 기록입니다. 실제 소유자나 위치를 나타내지 않습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-17T06:30:00Z",
+    "tags": [
+      "IPv4",
+      "문서용 IP",
+      "네트워크",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-certificate",
+      "demo-nova-inventory"
+    ]
+  },
+  {
+    "id": "demo-nova-edge",
+    "title": "Nova · 엣지 노드",
+    "kind": "ip",
+    "value": "198.51.100.23",
+    "description": "엣지 노드 연결을 표현한 합성 데이터입니다. 어떤 실제 서버에 대한 검사도 수행하지 않았습니다.",
+    "source": "네트워크 기록 샘플",
+    "observedAt": "2026-11-16T05:30:00Z",
+    "tags": [
+      "IPv4",
+      "엣지",
+      "문서용 IP",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-package",
+    "title": "Nova · 배포 패키지 해시",
+    "kind": "hash",
+    "value": "5be0c3979445b57bdbf9700fad401efc4aafd095946510b7bc6b4da87626d4e5",
+    "description": "샘플 문자열을 SHA-256으로 계산한 값입니다. 실제 악성 파일이나 평판 점수를 의미하지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-15T04:30:00Z",
+    "tags": [
+      "SHA-256",
+      "무결성",
+      "파일",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-manifest",
+    "title": "Nova · 매니페스트 해시",
+    "kind": "hash",
+    "value": "23fa5a6f4f7b966317eb7b82d93a25a60bf826e277294b841c8176c5c791e27a",
+    "description": "가상 매니페스트의 무결성 식별자 예시입니다. 파일은 포함되지 않습니다.",
+    "source": "파일 메타데이터 샘플",
+    "observedAt": "2026-11-14T03:30:00Z",
+    "tags": [
+      "SHA-256",
+      "매니페스트",
+      "샘플"
+    ],
+    "url": "",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-certificate",
+    "title": "Nova · certificate 갱신 기록",
+    "kind": "document",
+    "value": "NOVA-CERT-2026",
+    "description": "공개 인증서 관찰을 기록하는 형식의 예시입니다. 유효기간과 연결 관계는 모두 데모용으로 작성했습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-13T02:30:00Z",
+    "tags": [
+      "certificate",
+      "TLS",
+      "운영 기록",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-inventory"
+    ]
+  },
+  {
+    "id": "demo-nova-release",
+    "title": "Nova · 릴리스 노트",
+    "kind": "document",
+    "value": "NOVA-RELEASE-2026",
+    "description": "가상 프로젝트의 릴리스 문서입니다. 검색, 저장, CSV 내보내기 흐름을 테스트할 수 있습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-12T01:30:00Z",
+    "tags": [
+      "릴리스",
+      "문서",
+      "변경 이력",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-advisory",
+    "title": "Nova · 보안 권고문 샘플",
+    "kind": "document",
+    "value": "NOVA-ADVISORY-2026",
+    "description": "보안 권고문을 정리하는 형식의 샘플입니다. 실제 취약점이나 침해 사실을 주장하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-11T00:30:00Z",
+    "tags": [
+      "보안 공지",
+      "가이드",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-inventory",
+    "title": "Nova · 공개 자산 목록",
+    "kind": "document",
+    "value": "NOVA-ASSETS-2026",
+    "description": "도메인, IP, 문서의 명시적 연결을 보여 주는 가상의 자산 목록입니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-09T23:30:00Z",
+    "tags": [
+      "자산 목록",
+      "인프라",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  },
+  {
+    "id": "demo-nova-policy",
+    "title": "Nova · 데이터 사용 정책",
+    "kind": "document",
+    "value": "NOVA-POLICY-2026",
+    "description": "출처와 자료 이용 조건을 함께 관리하는 예시 문서입니다. 개인정보 및 인증정보는 포함하지 않습니다.",
+    "source": "공개 문서 샘플",
+    "observedAt": "2026-11-08T22:30:00Z",
+    "tags": [
+      "정책",
+      "데이터 출처",
+      "샘플"
+    ],
+    "url": "https://example.org/",
+    "related": [
+      "demo-nova-root",
+      "demo-nova-network",
+      "demo-nova-certificate"
+    ]
+  }
+]

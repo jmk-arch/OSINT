@@ -1,0 +1,12 @@
+.git
+.env
+.env.local
+.env.production
+.env.development
+tests
+docs
+README.md
+TEST-RESULTS.md
+deploy.cmd
+deploy.sh
+*.zip

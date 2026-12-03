@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sample-document-1",
+    "title": "나의 공개 연구 문서",
+    "kind": "document",
+    "value": "RESEARCH-001",
+    "description": "가져오기 형식을 확인하는 예시입니다.",
+    "source": "내 연구 자료",
+    "observedAt": "2026-12-01T00:00:00Z",
+    "tags": [
+      "연구",
+      "예시"
+    ],
+    "url": "https://example.org/",
+    "related": []
+  }
+]

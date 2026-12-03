@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1014">
+  <meta name="description" content="TRACEFIELD — 출처가 남는 검색. 공개 자료와 사용 권한이 있는 데이터로 만드는 나만의 리서치 워크스페이스.">
+  <title>TRACEFIELD — Research Workspace</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 이동</a>
+  <div id="app"><div class="boot-screen"><div class="boot-mark"></div><strong>TRACEFIELD</strong><span>워크스페이스를 준비하고 있어요.</span></div></div>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="detail-dialog" class="detail-dialog" aria-label="기록 상세 보기"><div id="detail-content"></div></dialog>
+  <dialog id="import-dialog" class="modal-dialog" aria-labelledby="import-title"><div id="import-content"></div></dialog>
+  <dialog id="login-dialog" class="modal-dialog small-dialog" aria-labelledby="login-title"><div id="login-content"></div></dialog>
+  <dialog id="help-dialog" class="modal-dialog small-dialog" aria-labelledby="help-title">
+    <div class="modal-heading"><div><span class="eyebrow">WORKSPACE SHORTCUTS</span><h2 id="help-title">더 빠르게 탐색하기</h2></div><button type="button" class="icon-button" data-close="help-dialog" aria-label="닫기">×</button></div>
+    <div class="shortcut-row"><span>검색창으로 이동</span><kbd>/</kbd></div><div class="shortcut-row"><span>검색 실행</span><kbd>Enter</kbd></div><div class="shortcut-row"><span>패널 닫기</span><kbd>Esc</kbd></div><div class="shortcut-row"><span>다음 항목으로 이동</span><kbd>Tab</kbd></div>
+    <p class="muted small-text">검색 결과의 제목을 누르면 출처와 관련 기록을 확인할 수 있어요.</p>
+  </dialog>
+  <noscript><p class="noscript-note">TRACEFIELD를 사용하려면 브라우저에서 JavaScript를 활성화해 주세요.</p></noscript>
+</body>
+</html>
